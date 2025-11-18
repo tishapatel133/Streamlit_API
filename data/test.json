@@ -1,0 +1,14 @@
+{
+  "input_test": {
+    "mean_radius": 14.5,
+    "mean_texture": 20.1,
+    "mean_perimeter": 96.0,
+    "mean_area": 680.0,
+    "mean_smoothness": 0.095,
+    "mean_compactness": 0.12,
+    "mean_concavity": 0.10,
+    "mean_concave_points": 0.06,
+    "mean_symmetry": 0.18,
+    "mean_fractal_dimension": 0.062
+  }
+}
